@@ -83,3 +83,18 @@ I’m always interested in learning, collaborating and building something meanin
 <p align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=CarlosCodesHQ&theme=tokyo-night&hide_border=true&area=true" width="100%" />
 </p>
+---
+
+## 🚀 Featured Projects
+
+<p align="center">
+  <a href="https://github.com/CarlosCodesHQ">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=CarlosCodesHQ&repo=CarlosCodesHQ&theme=tokyonight&hide_border=true" />
+  </a>
+</p>
+
+### 💡 What I'm Building
+
+- 🌍 **Climate Guard Ghana** – A technology-driven climate awareness and environmental action project.
+- 🏫 **Carlos Educore** – Exploring innovative solutions for school management and digital education.
+- 🤖 **AI-Powered Projects** – Experimenting with artificial intelligence and automation.
