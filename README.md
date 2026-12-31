@@ -98,3 +98,26 @@ I’m always interested in learning, collaborating and building something meanin
 - 🌍 **Climate Guard Ghana** – A technology-driven climate awareness and environmental action project.
 - 🏫 **Carlos Educore** – Exploring innovative solutions for school management and digital education.
 - 🤖 **AI-Powered Projects** – Experimenting with artificial intelligence and automation.
+⸻
+
+🤝 Connect With Me
+
+<p align="center">
+  <a href="https://github.com/CarlosCodesHQ">
+    <img src="https://img.shields.io/badge/GitHub-CarlosCodesHQ-181717?style=for-the-badge&logo=github" />
+  </a>
+  <a href="https://www.linkedin.com/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
+  </a>
+</p>
+<p align="center">
+  💡 Open to learning, collaboration and exciting tech projects.
+</p>
+
+⸻
+
+<p align="center">
+  <b>Thanks for visiting my profile!</b>
+  <br>
+  Let's build something amazing together. 🚀
+</p>
