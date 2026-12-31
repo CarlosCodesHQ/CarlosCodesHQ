@@ -2,9 +2,8 @@
 <h3 align="center">AI Builder | Vibe Coder | Aspiring Software Developer 🇬🇭</h3>
 <p align="center">
   Turning ideas into reality through technology, creativity and AI.
-</p>
 <p align="center">
-  <img src="https://github.com/CarlosCodesHQ/CarlosCodesHQ/blob/main/WhatsApp%20Image%202026-12-31%20at%202.29.40AM%281%29.jpeg?raw=true" width="100%" alt="CARLOS CODES Banner">
+  <img src="https://raw.githubusercontent.com/CarlosCodesHQ/CarlosCodesHQ/main/WhatsApp%20Image%202026-12-31%20at%202.29.40%20AM%20%281%29.jpeg" width="100%" alt="CARLOS CODES Banner">
 </p>
 ⸻
 
