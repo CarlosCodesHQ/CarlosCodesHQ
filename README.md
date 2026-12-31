@@ -69,3 +69,10 @@ I’m always interested in learning, collaborating and building something meanin
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=CarlosCodesHQ&theme=tokyonight&hide_border=true" />
 </p>
+---
+
+## 🏆 GitHub Trophies
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=CarlosCodesHQ&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4&row=1" />
+</p>
