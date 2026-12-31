@@ -4,7 +4,7 @@
   Turning ideas into reality through technology, creativity and AI.
 </p>
 <p align="center">
-  <img src="./WhatsApp%20Image%202026-12-31%20at%202.29.40AM(1).jpeg" width="100%" alt="Carlos Codes Banner">
+  <img src="https://github.com/CarlosCodesHQ/CarlosCodesHQ/blob/main/WhatsApp%20Image%202026-12-31%20at%202.29.40AM%281%29.jpeg?raw=true" width="100%" alt="CARLOS CODES Banner">
 </p>
 ⸻
 
