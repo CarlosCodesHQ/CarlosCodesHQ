@@ -47,3 +47,12 @@ I’m always interested in learning, collaborating and building something meanin
 <p align="center">
   Building. Learning. Improving. Repeating. 🚀
 </p>
+---
+
+## 🛠️ Tech Stack & Tools
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,js,python,cpp,git,github,vscode" />
+</p>
+
+---
