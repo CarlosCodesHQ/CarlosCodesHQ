@@ -3,7 +3,9 @@
 <p align="center">
   Turning ideas into reality through technology, creativity and AI.
 </p>
-
+<p align="center">
+  <img src="./WhatsApp%20Image%202026-12-31%20at%202.29.40AM(1).jpeg" width="100%" alt="Carlos Codes Banner">
+</p>
 ⸻
 
 👨‍💻 About Me
